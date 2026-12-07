@@ -1,0 +1,2 @@
+// Integration contract only. Never embed a bot token or client secret here.
+export function createUKBClient(baseURL){const base=new URL(baseURL);if(base.protocol!=='https:')throw Error('HTTPS erforderlich');return {async request(path,options={}){if(!/^\/api\/v1\/[a-zA-Z0-9/_-]+$/.test(path))throw Error('Ungültiger API-Pfad');const response=await fetch(new URL(path,base),{...options,credentials:'include',headers:{'Content-Type':'application/json',...options.headers}});if(!response.ok)throw Error('API: '+response.status);return response.json()}}}
