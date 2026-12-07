@@ -1,0 +1,1 @@
+'use strict';const connectedUrl='https://ukb-api.apps.bot-hosting.cloud/login';const link=document.createElement('a');link.textContent='Geschützter Arbeitsplatz (Discord)';link.href=connectedUrl;link.style.cssText='display:inline-block;margin:12px;color:#65baff';document.querySelector('.welcome').append(link);
